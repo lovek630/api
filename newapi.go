@@ -1,7 +1,9 @@
-30 March Api
-oasodfkasfdooasfd
-asdfoaksofdkoasfdoasdf
-asdfa
-sfdkasfd
-asfd
-saf
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	fmt.Println("Hello, Jenkins + Go test successful!")
+}
